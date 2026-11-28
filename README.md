@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Mohazma Zahid 👋
 
-<!--
-**mohazma-zahid/mohazma-zahid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Artificial Intelligence Student at the University of Haripur.
 
-Here are some ideas to get you started:
+🤖 Interested in Artificial Intelligence, Machine Learning, and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently working on Python and Machine Learning projects.
+
+📚 Building practical skills through hands-on projects and continuous learning.
+
+Technical Interests
+
+- Python
+- Machine Learning
+- Data Analysis
+- Data Visualization
+- Artificial Intelligence
+- Scikit-learn
+
+Projects
+
+I am currently building a collection of Machine Learning projects, including classification, regression, clustering, prediction, and recommendation systems.
+
+Goals
+
+To improve my technical skills and develop practical AI solutions.
